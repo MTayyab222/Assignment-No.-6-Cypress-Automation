@@ -1,0 +1,16 @@
+{
+  "name": "cypress-saucedemo-automation",
+  "version": "1.0.0",
+  "description": "UI Test Automation for SauceDemo using Cypress with Page Object Model",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:headed": "cypress run --headed",
+    "cy:run:chrome": "cypress run --browser chrome"
+  },
+  "devDependencies": {
+    "cypress": "^13.6.0"
+  },
+  "author": "",
+  "license": "ISC"
+}
